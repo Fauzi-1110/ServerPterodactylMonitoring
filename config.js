@@ -1,6 +1,6 @@
 globalThis.domain = "https://yourdomain"
 globalThis.apikey = "ptlc_"
-globalThis.serverId = ""
+globalThis.serverId = "" //server id yang akan di akses/monitoring
 
 //data teks yang mengandung ini bakal di abaikan di console output
 globalThis.ignoreList = [
